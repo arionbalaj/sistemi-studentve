@@ -1,4 +1,5 @@
 // Autori: Arion Balaj
+// Moduli i menaxhimit te studenteve
 #include "Student.h"
 #include <algorithm>
 #include <iostream>
