@@ -1,5 +1,6 @@
 // Autori: Arion Balaj
 // Moduli i menaxhimit te studenteve
+// Fshin studentin me ID-ne e dhene; kthen false nese nuk ekziston
 #include "Student.h"
 #include <algorithm>
 #include <iostream>
