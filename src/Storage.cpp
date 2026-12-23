@@ -1,3 +1,4 @@
+// Ruajtja dhe ngarkimi i të dhënave nga skedarët
 // Autori: Flamur Rrahmani
 #include "Storage.h"
 #include <fstream>
