@@ -26,6 +26,7 @@ std::vector<Student> loadStudents(const std::string& path) {
     return v;
 }
 
+// Ruajtja e listës së lëndëve në skedar
 void saveCourses(const std::string& path, const std::vector<Course>& v) {
     std::ofstream f(path);
     for (const auto& c : v) f << c.id << ';' << c.titulli << ';' << c.kreditet << '\n';
