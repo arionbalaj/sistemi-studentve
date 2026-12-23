@@ -12,6 +12,7 @@ namespace Storage {
     for (const auto& s : v) f << s.id << ';' << s.emri << ';' << s.mbiemri << '\n';
 }
 
+// Ngarkimi i listës së studentëve nga skedari
 std::vector<Student> loadStudents(const std::string& path) {
     std::vector<Student> v;
     std::ifstream f(path);
