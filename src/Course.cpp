@@ -1,5 +1,6 @@
 // Autori: Bled Bejtullahu
 // Moduli i menaxhimit të lëndëve
+// Funksionet për menaxhimin e lëndëve
 #include "Course.h"
 #include <algorithm>
 #include <iostream>
