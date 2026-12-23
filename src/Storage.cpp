@@ -1,3 +1,4 @@
+
 // Ruajtja dhe ngarkimi i të dhënave nga skedarët
 // Autori: Flamur Rrahmani
 #include "Storage.h"
@@ -6,7 +7,7 @@
 
 namespace Storage {
 
-void saveStudents(const std::string& path, const std::vector<Student>& v) {
+ // Ruajtja e listës së studentëve në skedar.void saveStudents(const std::string& path, const std::vector<Student>& v) {
     std::ofstream f(path);
     for (const auto& s : v) f << s.id << ';' << s.emri << ';' << s.mbiemri << '\n';
 }
