@@ -10,6 +10,8 @@ bool GradeManager::shto(const Grade& g) {
     return true;
 }
 
+//Funksionet per menaxhimin e notave te studenteve 
+
 double GradeManager::mesatarja(int studentId) const {
     int sum = 0, n = 0;
     for (const auto& g : data_)
