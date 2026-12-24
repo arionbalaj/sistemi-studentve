@@ -1,4 +1,6 @@
 // Autori: Arion Balaj
+// Moduli i menaxhimit te studenteve
+// Fshin studentin me ID-ne e dhene; kthen false nese nuk ekziston
 #include "Student.h"
 #include <algorithm>
 #include <iostream>
@@ -12,7 +14,7 @@ bool StudentManager::fshij(int id) {
     data_.erase(it, data_.end());
     return true;
 }
-
+// Kerkon studentin sipas ID-se; kthen nullptr nese nuk gjendet
 const Student* StudentManager::gjej(int id) const {
     for (const auto& s : data_)
         if (s.id == id) return &s;
