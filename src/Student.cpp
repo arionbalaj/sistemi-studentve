@@ -1,12 +1,12 @@
 // Autori: Arion Balaj
 // Moduli i menaxhimit te studenteve
-// Fshin studentin me ID-ne e dhene; kthen false nese nuk ekziston
+
 #include "Student.h"
 #include <algorithm>
 #include <iostream>
 
 void StudentManager::shto(const Student& s) { data_.push_back(s); }
-
+// Fshin studentin me ID-ne e dhene; kthen false nese nuk ekziston
 bool StudentManager::fshij(int id) {
     auto it = std::remove_if(data_.begin(), data_.end(),
                              [id](const Student& s) { return s.id == id; });
