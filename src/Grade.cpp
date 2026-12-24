@@ -2,6 +2,8 @@
 #include "Grade.h"
 #include <iostream>
 
+// Moduli i notave dhe llogaritja e mesatares
+
 bool GradeManager::shto(const Grade& g) {
     if (g.nota < 5 || g.nota > 10) return false;
     data_.push_back(g);
