@@ -1,3 +1,5 @@
+
+// Ruajtja dhe ngarkimi i të dhënave nga skedarët
 // Autori: Flamur Rrahmani
 #include "Storage.h"
 #include <fstream>
@@ -5,11 +7,12 @@
 
 namespace Storage {
 
-void saveStudents(const std::string& path, const std::vector<Student>& v) {
+ // Ruajtja e listës së studentëve në skedar.void saveStudents(const std::string& path, const std::vector<Student>& v) {
     std::ofstream f(path);
     for (const auto& s : v) f << s.id << ';' << s.emri << ';' << s.mbiemri << '\n';
 }
 
+// Ngarkimi i listës së studentëve nga skedari
 std::vector<Student> loadStudents(const std::string& path) {
     std::vector<Student> v;
     std::ifstream f(path);
@@ -23,6 +26,7 @@ std::vector<Student> loadStudents(const std::string& path) {
     return v;
 }
 
+// Ruajtja e listës së lëndëve në skedar
 void saveCourses(const std::string& path, const std::vector<Course>& v) {
     std::ofstream f(path);
     for (const auto& c : v) f << c.id << ';' << c.titulli << ';' << c.kreditet << '\n';
